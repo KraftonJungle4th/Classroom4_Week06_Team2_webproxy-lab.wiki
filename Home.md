@@ -15,5 +15,5 @@
 - Computer_Systems_A_Programmers_Perspective_3rd
 - [백강민의 CS:APP 8장](https://erin-loft.tistory.com/145)
 - [백강민의 CS:APP 10장](https://erin-loft.tistory.com/202)
-- [백강민의 CS:APP 11장](https://erin-loft.tistory.com/145)
+- [백강민의 CS:APP 11장](https://erin-loft.tistory.com/164)
 - [백강민의 CS:APP 12장](https://erin-loft.tistory.com/205)
