@@ -10,7 +10,9 @@
 
 ### TCP/IP 계층
 
-### 소켓 & 소켓 인터페이스 (socket, bind, listen, accept, connect, close)
+### 소켓
+
+### 소켓 인터페이스 (socket, bind, listen, accept, connect, close)
 
 ### 클라이언트-서버 모델 이해
 
@@ -20,11 +22,11 @@
 
 ### 웹 서버
 
-### 웹 컨텐츠 이해 (MIME type, 정적, 동적, CGI)
+### 웹 컨텐츠 (MIME type, 정적, 동적, CGI)
 
-### HTTP 이해 (요청/응답, 헤더, 메소드, 상태 코드, HEAD 메소드)
+### HTTP (요청/응답, 헤더, 메소드, 상태 코드, HEAD 메소드)
 
-### 프록시 서버 이해
+### 프록시 서버
 
 ## 책 읽기
 
