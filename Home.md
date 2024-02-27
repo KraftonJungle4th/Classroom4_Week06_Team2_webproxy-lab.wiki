@@ -3,7 +3,7 @@
 
 이 위키는 정글 커리큘럼의 5주차에 진행되는 학습 내용 중 코어타임 회의 시간 동안 발언된 내용을 요약하여 기술합니다.
 
-## 들어가며
+## 구현 관련 자료
 
 * [Home](https://github.com/KraftonJungle4th/Classroom4_Week06_Team2_malloc-lab/wiki) - 현재 페이지
 
